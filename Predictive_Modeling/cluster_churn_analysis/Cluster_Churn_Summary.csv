@@ -1,0 +1,5 @@
+Cluster,Total_Customers,Average_Churn_Risk,Actual_Churn_Rate,Average_Tenure,Average_MonthlyCharges,Customer_Segment
+0,330,66.62,48.48,-0.69,0.57,Short tenure - High charges
+1,265,41.34,24.53,-0.89,-1.01,Short tenure - Low charges
+2,287,26.45,15.68,1.11,0.9,Long tenure - High charges
+3,175,9.64,6.29,0.87,-1.04,Long tenure - Low charges

@@ -1,0 +1,6 @@
+,Accuracy,Recall,Precision,F1-score,ROC AUC
+ANN (test),0.734,0.701,0.5,0.584,0.805
+Logistic regression (test),0.714,0.726,0.476,0.575,0.809
+ANN (validation),0.742,0.746,0.51,0.606,0.826
+Logistic regression (validation),0.741,0.779,0.507,0.614,0.822
+Naive baseline (test),0.734,0.0,0.0,0.0,0.5

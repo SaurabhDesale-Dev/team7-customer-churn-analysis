@@ -1,0 +1,10 @@
+Rank,Variable,AUC drop (mean),AUC drop (SD)
+1,tenure,0.202,0.0146
+2,MonthlyCharges,0.1177,0.0108
+3,SeniorCitizen,0.0118,0.0026
+4,PhoneService,0.0056,0.0023
+5,Dependents,0.0034,0.0018
+6,Contract,0.0008,0.0023
+7,MultipleLines,0.0002,0.0007
+8,InternetService,0.0002,0.0014
+9,gender,-0.0009,0.0015

@@ -1,0 +1,5 @@
+,ANN,Logistic regression
+True negative,579,551
+False positive,197,225
+False negative,84,77
+True positive,197,204

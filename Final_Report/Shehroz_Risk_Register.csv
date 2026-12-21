@@ -1,0 +1,11 @@
+﻿Risk,Likelihood,Impact,Response,Proposed owner,Review status
+BA-01 Scope grows beyond the agreed analysis,Med,Med,Agree changes with the PM. Treat campaign delivery as future business work.,Shehroz,Team confirmation pending
+BA-02 Recommendations overstate the evidence,Med,High,Use a controlled retention trial. Explain that predictive importance does not establish cause.,Shehroz,Team confirmation pending
+BA-03 Reports use different figures or versions,Med,High,Use dated source files. Keep test figures separate from full-dataset figures.,Shehroz,Team confirmation pending
+D-01 Matching profiles affect evaluation,Med,High,Retain the count definitions. Compare performance without overlapping profiles on a suitable fresh evaluation.,Harjot and Shivani,Team confirmation pending
+D-02 ANN and clustering scalers differ,Med,Med,Verify the final assignments using the original unrounded scalers.,Dilina and Harjot,Team confirmation pending
+M-01 Churners are missed,High,High,Monitor the 84 missed churners. Test thresholds on validation data against contact capacity.,Shivani,Team confirmation pending
+M-02 Unnecessary contacts increase cost,High,Med,Precision is 50%. Test contact and offer costs before expansion.,Shehroz and Shivani,Team confirmation pending
+M-03 Scores overstate absolute risk,High,High,Assess calibration on independent data before using probabilities for forecasts.,Shivani,Team confirmation pending
+P-01 Reproduction may differ in another environment,Med,High,Folder location fixed. Retain package versions and confirm a fresh run before recording.,Shivani and Saurabh,Team confirmation pending
+P-02 Review or video recording is delayed,Med,High,Confirm report sections by 22 Dec and agree the recording time with the team.,Saurabh,Team confirmation pending

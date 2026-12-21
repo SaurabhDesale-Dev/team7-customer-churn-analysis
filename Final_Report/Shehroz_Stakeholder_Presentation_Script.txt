@@ -1,0 +1,28 @@
+STAKEHOLDER PRESENTATION SCRIPT
+Shehroz Khan, Business Analyst, Team 7
+21 December 2026
+About three minutes for Shehroz's part of the team demonstration.
+
+SLIDE 1  CUSTOMER RETENTION FINDINGS
+My part explains what the churn analysis means for the business and which retention actions are worth testing.
+
+SLIDE 2  MAIN CHURN FACTORS
+Shivani's results show that tenure and monthly charges are the strongest predictors. In the test data, about 44 percent of customers in their first year churned, compared with about 10 percent after four years. Higher monthly charges also go with higher churn. These are associations, so a support conversation should establish the customer's actual concern.
+
+SLIDE 3  THE CUSTOMER SEGMENTS
+Dilina's results rank the short-tenure, high-charge group first, with observed churn of 48.48 percent in the test set. The long-tenure, low-charge group has the lowest observed churn, at 6.29 percent. This supports a different level of contact for each group.
+
+SLIDE 4  WHAT THE MODEL GETS RIGHT AND MISSES
+The ANN identifies 197 of the 281 churners. It misses 84 and incorrectly flags 197 customers who stayed. Half the flagged customers actually churned. Logistic regression catches seven more churners but raises 28 more false alarms, so the choice should reflect contact costs and capacity.
+
+SLIDE 5  RECOMMENDED RETENTION ACTIONS
+Start with onboarding support and a plan review for newer customers on higher charges. Use simple welcome guidance for other new customers. Offer a service and value review to established customers on higher bills, while keeping contact lighter for the lowest-risk group. Accessible support should follow individual needs and preferences.
+
+SLIDE 6  A MEASURED PILOT
+I propose a 90-day trial after business approval, with eligible customers assigned to the retention approach or usual service. Compare retention over the same period, and track contact costs, offers and complaints. After approval and access to current data, a monthly risk list could help the retention team plan contact. This will show whether the intervention improves outcomes rather than simply whether a model predicts churn.
+
+SLIDE 7  LIMITATIONS AND NEXT STEPS
+The average model score is higher than observed churn in every cluster. Class weights give more emphasis to churners during training, which can shift these scores. We should use scores for relative prioritisation until calibration is checked. Shivani has fixed the model folder and added the architecture document. The team still needs to confirm scaler compatibility and the matching-profile review. The recommended actions remain proposals for testing.
+
+REFERENCES
+The slides cite the team reports and result files. Open scikit-learn documentation supports the interpretation of importance, calibration and threshold choice.

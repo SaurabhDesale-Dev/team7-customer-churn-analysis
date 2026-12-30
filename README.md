@@ -35,6 +35,24 @@ Dataset_ATS_v2.csv – 7,043 telecom customers, 10 columns, 26.5% churn rate.
 | kmeans_model | Trained K-Means model (kmeans_model.pkl), scaler (scaler.pkl) and notebook | Dilina |
 | cluster_visualisations | Labelled cluster charts and a business insights document | Dilina, Shehroz |
 
+### Predictive_Modeling
+| Folder | Contents | Owner |
+|---|---|---|
+| ann_architecture | ANN architecture document (PDF) and network diagram | Shivani |
+| ANN_Model | Trained ANN (models/ann_churn_model.keras), training notebook, evaluation results, figures and test predictions | Shivani |
+| cluster_churn_analysis | ANN churn risk for each K-Means cluster: notebook, chart and summary | Dilina |
+
+### Final_Report
+| File | Contents |
+|---|---|
+| Final_Report_Team7.pdf | Final report: key findings, churn factors, retention recommendations, limitations |
+| Other files | Each member's draft section, risk register and stakeholder presentation |
+
+## Key results
+- ANN (test set, 1,057 customers): accuracy 73.4%, recall 0.70 (197 of 281 churners), ROC AUC 0.805
+- Top churn drivers: tenure, monthly charges, senior citizen status
+- Highest-risk segment: short tenure, high charges (~49% churn)
+
 ## How we work
 Everyone uploads their work directly to the **main** branch, into the folder
 for their deliverable. Saurabh checks each upload against the rubric.
